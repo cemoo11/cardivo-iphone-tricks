@@ -814,6 +814,34 @@
         "calc-delete",
         "haptic-keyboard"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "post": 1,
+      "theme": "health",
+      "tips": [
+        "background-sounds",
+        "sleep-schedule",
+        "screen-distance"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "post": 2,
+      "theme": "keyboard",
+      "tips": [
+        "text-replacement",
+        "double-space",
+        "one-hand-keyboard"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "low-power"
+      ]
     }
   ]
 }

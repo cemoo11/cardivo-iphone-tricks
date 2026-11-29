@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "check-in",
+    "recently-deleted",
+    "dot-com",
+    "three-finger-undo",
+    "namedrop",
+    "live-listen",
+    "eye-tracking"
+  ],
+  "slides": 9,
+  "title": "7 iPhone hacks for busy New Yorkers",
+  "caption": "iPhone tricks every New Yorker needs 🗽\nSwipe through before your stop.\n\nExtra tricks to try:\n• Schedule a text with Send Later in Messages\n• Show your battery percentage in the status bar\n• Swipe down on the Home Screen to search anything\n• Swipe left with three fingers to undo, right to redo\n• Hold a photo's subject to lift it off the background\n\nGet Cardivo in 3 steps:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#iphonehacks #nycliving #cardivo #newyork #brooklyn #iphonetips #iphonetricks #foryou #iphonetipsandtricks",
+  "slot_et": "2026-11-30T12:30:00-05:00",
+  "due_at_utc": "2026-11-30T17:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/08.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-2/09.jpg"
+  ],
+  "buffer_post_id": null
+}

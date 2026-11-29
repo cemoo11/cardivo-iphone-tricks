@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "account": "ny",
+  "post": 1,
+  "theme": "mixed",
+  "tips": [
+    "haptic-keyboard",
+    "calc-delete",
+    "pin-chats",
+    "send-later",
+    "trackpad",
+    "voice-isolation",
+    "shake-undo"
+  ],
+  "slides": 9,
+  "title": "7 iPhone tricks every New Yorker should know",
+  "caption": "NYC, you've been using your iPhone wrong 😳\nFollow for a new iPhone trick every day, straight from New York.\n\nMore things your iPhone can do:\n• Recover deleted photos from Recently Deleted\n• Pin your favorite chats at the top of Messages\n• Swipe on the Calculator display to delete the last digit\n• Download offline maps before a trip\n• Swap contacts with NameDrop by holding two iPhones together\n• Hold a photo's subject to lift it off the background\n\nWant Cardivo? Here's how 👇\n1. Open the App Store\n2. Type \"Cardivo\" in the search bar\n3. Tap Get and open the app\n\n#iphonehacks #techhacks #iphonetricks #iphonetips #nyc #cardivo #manhattan #nycliving #iphone16",
+  "slot_et": "2026-11-30T07:30:00-05:00",
+  "due_at_utc": "2026-11-30T12:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/08.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/ny-post-1/09.jpg"
+  ],
+  "buffer_post_id": null
+}

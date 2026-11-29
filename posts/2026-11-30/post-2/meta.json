@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "account": "main",
+  "post": 2,
+  "theme": "keyboard",
+  "tips": [
+    "text-replacement",
+    "double-space",
+    "one-hand-keyboard"
+  ],
+  "slides": 5,
+  "title": "3 underrated iPhone keyboard features",
+  "caption": "Things your iPhone can do that you didn't know about ✨\nFollow for a new iPhone trick every day.\n\nA few more iPhone tips:\n• Use Text Replacement to type your email in two keystrokes\n• Scan documents straight into Notes\n• Edit or unsend an iMessage by holding it\n• Convert currency right inside the Calculator\n\nWant Cardivo? Here's how 👇\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#lifehacks #iphonetricks #ios #cardivo #iphonesettings #hiddenfeatures #iphonetips #iphonehacks #learnontiktok",
+  "slot_et": "2026-11-30T13:00:00-05:00",
+  "due_at_utc": "2026-11-30T18:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-11-30/post-2/05.jpg"
+  ],
+  "buffer_post_id": null
+}

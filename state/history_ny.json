@@ -819,6 +819,47 @@
         "passwords-app",
         "precise-location"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "haptic-keyboard",
+        "calc-delete",
+        "pin-chats",
+        "send-later",
+        "trackpad",
+        "voice-isolation",
+        "shake-undo"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "check-in",
+        "recently-deleted",
+        "dot-com",
+        "three-finger-undo",
+        "namedrop",
+        "live-listen",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "double-space",
+        "sound-recognition",
+        "bold-text",
+        "assistive-access",
+        "grid-level",
+        "volume-shutter"
+      ]
     }
   ]
 }
