@@ -842,6 +842,39 @@
       "tips": [
         "low-power"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 1,
+      "theme": "productivity",
+      "tips": [
+        "universal-clipboard",
+        "hide-distracting",
+        "offline-maps"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 2,
+      "theme": "privacy",
+      "tips": [
+        "hide-my-email",
+        "privacy-report",
+        "precise-location",
+        "stolen-device",
+        "share-wifi"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 3,
+      "theme": "settings",
+      "tips": [
+        "reduce-white-point",
+        "lock-apps",
+        "app-library",
+        "lock-screen"
+      ]
     }
   ]
 }

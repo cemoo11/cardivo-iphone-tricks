@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-01",
+  "account": "main",
+  "post": 2,
+  "theme": "privacy",
+  "tips": [
+    "hide-my-email",
+    "privacy-report",
+    "precise-location",
+    "stolen-device",
+    "share-wifi"
+  ],
+  "slides": 7,
+  "title": "5 hidden iPhone privacy features you're not using",
+  "caption": "iOS tips every iPhone user should know 📲\nSend this to someone who still doesn't know.\n\nBonus iPhone hacks:\n• Share your Wi-Fi password by holding iPhones close\n• Press volume up to take a photo, hold it for video\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Point your camera at text and copy it with Live Text\n• Move many apps at once by tapping them while dragging\n• Download offline maps before a trip\n\nGet Cardivo in 3 steps:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#iphonetips #hiddenfeatures #iphonehacks #techtips #cardivo #iphonetricks #techtok",
+  "slot_et": "2026-12-01T13:00:00-05:00",
+  "due_at_utc": "2026-12-01T18:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/post-2/07.jpg"
+  ],
+  "buffer_post_id": null
+}

@@ -860,6 +860,44 @@
         "grid-level",
         "volume-shutter"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "auto-lock",
+        "battery-health",
+        "low-power",
+        "charge-limit",
+        "bg-refresh"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "walking-steadiness",
+        "night-shift",
+        "screen-distance",
+        "motion-cues",
+        "sleep-schedule",
+        "loud-audio"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 3,
+      "theme": "settings",
+      "tips": [
+        "control-center",
+        "lock-screen",
+        "home-search",
+        "lock-apps",
+        "reduce-white-point",
+        "dark-icons"
+      ]
     }
   ]
 }

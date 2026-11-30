@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-01",
+  "account": "ny",
+  "post": 3,
+  "theme": "settings",
+  "tips": [
+    "control-center",
+    "lock-screen",
+    "home-search",
+    "lock-apps",
+    "reduce-white-point",
+    "dark-icons"
+  ],
+  "slides": 8,
+  "title": "6 hidden iPhone features NYC needs to know",
+  "caption": "Stop scrolling, New York — these iPhone tips are worth it 🛑\nTag a New Yorker who needs this.\n\nMore things your iPhone can do:\n• Turn on a camera grid and level for straighter photos\n• Pin your favorite chats at the top of Messages\n• Lock any app with Face ID by holding its icon\n• Hold a photo's subject to lift it off the background\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n\nHow to download Cardivo on iPhone:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#iphonehacks #manhattan #cardivo #newyorkcity #newyork #iphone17 #iphonetips #learnontiktok #iphonetricks",
+  "slot_et": "2026-12-01T20:30:00-05:00",
+  "due_at_utc": "2026-12-02T01:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-01/ny-post-3/08.jpg"
+  ],
+  "buffer_post_id": null
+}
