@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "post": 1,
+  "theme": "battery",
+  "tips": [
+    "bg-refresh",
+    "low-power"
+  ],
+  "slides": 4,
+  "title": "Apple'ın söylemediği iPhone pil taktikleri 🤫",
+  "caption": "iPhone kullanıyorsan bunu hemen kaydet 📌\nBölüm 46 — serinin devamı için takipte kal 🔔\n\n📱 Bunları da dene:\n• Gönderdiğin iMessage'ı basılı tut → düzenle ya da geri al\n• Ekranın en üstüne dokun → listenin başına anında dön\n• Uygulama simgesine basılı tut → Face ID ile kilitle\n• iPhone'ları yaklaştır → Wi-Fi şifresi otomatik paylaşılır\n\n📈 Cardivo ile tanış\nKamerayla nabız ölçümü, kalp atışı geçmişi, sade grafikler ve günlük seriler. Hepsi iPhone'unda, ekstra cihaz olmadan.\n\n📲 Cardivo'yu indirmek için:\n1. App Store'a gir\n2. Arama kısmına \"Cardivo\" yaz\n3. İndir ve hemen ölç\n\n#iphonetaktikleri #apple #cardivo #keşfet #iphone #keşfetteyiz #iphone17",
+  "publish_local": "2026-12-01T12:30:00",
+  "timezone": "Europe/Istanbul",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-01/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-01/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-01/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-01/post-1/04.jpg"
+  ],
+  "metricool_post_id": null
+}

@@ -469,6 +469,37 @@
         "reduce-white-point",
         "home-search"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "bg-refresh",
+        "low-power"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "walking-steadiness",
+        "medications",
+        "motion-cues",
+        "screen-distance"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "post": 3,
+      "theme": "settings",
+      "tips": [
+        "lock-apps",
+        "dark-icons",
+        "led-flash",
+        "home-search"
+      ]
     }
   ]
 }
