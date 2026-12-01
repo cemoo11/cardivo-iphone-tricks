@@ -500,6 +500,39 @@
         "led-flash",
         "home-search"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "lift-subject",
+        "namedrop",
+        "recently-deleted",
+        "undo-send"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "led-flash",
+        "back-tap",
+        "lock-apps",
+        "reduce-white-point",
+        "drag-apps"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "battery-percent",
+        "low-power",
+        "battery-health"
+      ]
     }
   ]
 }
