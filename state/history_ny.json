@@ -898,6 +898,85 @@
         "reduce-white-point",
         "dark-icons"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "shake-undo",
+        "trackpad",
+        "night-shift",
+        "background-sounds",
+        "measure",
+        "visual-lookup",
+        "loud-audio"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "one-hand-keyboard",
+        "tap-top",
+        "walking-steadiness",
+        "preserve-settings",
+        "sleep-schedule",
+        "live-text"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "text-replacement",
+        "calc-delete",
+        "three-finger-undo",
+        "dot-com",
+        "grid-level",
+        "burst",
+        "mirror-front"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "screen-distance",
+        "medications",
+        "shortcuts-automation",
+        "battery-health",
+        "loud-audio",
+        "unit-convert",
+        "bg-refresh"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "battery-percent",
+        "sleep-schedule",
+        "auto-lock",
+        "motion-cues",
+        "walking-steadiness"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "translate",
+        "low-power",
+        "charge-limit",
+        "listen-page",
+        "offline-maps"
+      ]
     }
   ]
 }

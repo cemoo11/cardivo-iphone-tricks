@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "one-hand-keyboard",
+    "tap-top",
+    "walking-steadiness",
+    "preserve-settings",
+    "sleep-schedule",
+    "live-text"
+  ],
+  "slides": 8,
+  "title": "6 settings every New Yorker should change today",
+  "caption": "NYC, you've been using your iPhone wrong 😳\nSave this for your next train ride.\n\nMore things your iPhone can do:\n• Swipe left with three fingers to undo, right to redo\n• Make the camera flash blink for notifications\n• Hold a photo's subject to lift it off the background\n• Edit or unsend an iMessage by holding it\n• Lock any app with Face ID by holding its icon\n• Swipe on the Calculator display to delete the last digit\n\nHow to download Cardivo on iPhone:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#newyork #iphonehacks #techtips #brooklyn #cardivo #iphonetricks #iphonesettings #iphonetips #newyorkcity",
+  "slot_et": "2026-12-02T17:30:00-05:00",
+  "due_at_utc": "2026-12-02T22:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-02/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

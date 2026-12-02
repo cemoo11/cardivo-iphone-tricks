@@ -875,6 +875,67 @@
         "app-library",
         "lock-screen"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "check-in",
+        "lift-subject",
+        "namedrop",
+        "send-later"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 2,
+      "theme": "accessibility",
+      "tips": [
+        "sound-recognition"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "post": 3,
+      "theme": "keyboard",
+      "tips": [
+        "three-finger-undo",
+        "text-replacement",
+        "calc-delete"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "volume-shutter",
+        "quicktake"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "listen-page",
+        "universal-clipboard",
+        "math-notes",
+        "offline-maps",
+        "live-voicemail"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 3,
+      "theme": "messages",
+      "tips": [
+        "pin-chats",
+        "undo-send",
+        "recently-deleted",
+        "send-later"
+      ]
     }
   ]
 }
