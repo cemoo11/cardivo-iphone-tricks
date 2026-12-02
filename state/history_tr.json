@@ -533,6 +533,40 @@
         "low-power",
         "battery-health"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "visual-lookup",
+        "scan-docs",
+        "burst",
+        "grid-level"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "hide-distracting",
+        "listen-page",
+        "offline-maps",
+        "translate",
+        "unit-convert"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "post": 3,
+      "theme": "accessibility",
+      "tips": [
+        "live-listen",
+        "eye-tracking",
+        "sound-recognition",
+        "assistive-access"
+      ]
     }
   ]
 }

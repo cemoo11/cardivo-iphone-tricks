@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "post": 3,
+  "theme": "accessibility",
+  "tips": [
+    "live-listen",
+    "eye-tracking",
+    "sound-recognition",
+    "assistive-access"
+  ],
+  "slides": 6,
+  "title": "iPhone'unda hemen açman gereken özellikler ⚙️",
+  "caption": "Arkadaşların bunu bilmiyor, sen öğren 😎\nBölüm 54 — serinin devamı için takipte kal 🔔\n\n📱 Bunları da dene:\n• Bildirim gelince flaş yansın (LED Flaş)\n• İki iPhone'u üstten birleştir → NameDrop ile numara değiş\n• Ana Ekran'da aşağı kaydır → her şeyi ara\n• Telefonu salla → yazdığını geri al\n\n💡 Son taktik: Cardivo\nSaat takmadan nabzını ölçmek ister misin? Cardivo kamera ve flaşı kullanarak kalp atışını ölçer, sonuçlarını günlük olarak kaydeder.\n\n📲 Cardivo'yu indirmek için:\n1. App Store'a gir\n2. Arama kısmına \"Cardivo\" yaz\n3. İndir ve hemen ölç\n\n#iphone15 #ios18 #iphone17 #iphone #cardivo #fyp #iphonetaktikleri",
+  "publish_local": "2026-12-03T21:30:00",
+  "timezone": "Europe/Istanbul",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-03/post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-03/post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-03/post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-03/post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-03/post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-03/post-3/06.jpg"
+  ],
+  "metricool_post_id": null
+}
