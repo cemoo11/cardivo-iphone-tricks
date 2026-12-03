@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-04",
+  "post": 1,
+  "theme": "privacy",
+  "tips": [
+    "share-wifi",
+    "silence-callers",
+    "privacy-report"
+  ],
+  "slides": 5,
+  "title": "iPhone'unda hemen açman gereken gizlilik özellikler ⚙️",
+  "caption": "Bunu öğrendikten sonra iPhone'unu bambaşka kullanacaksın 📱\nBilmeyen bir arkadaşına gönder 📤\n\n📱 Bunları da dene:\n• Bildirim gelince flaş yansın (LED Flaş)\n• Hesap makinesinde sayının üstünde kaydır → son rakam silinir\n• Uygulama simgesine basılı tut → Face ID ile kilitle\n• Şarjı %80'de sınırla → pil daha geç yıpranır\n• Fotoğraftaki kişiye basılı tut → arka planından ayır\n• Mesajlar'da + › Sonra Gönder → mesajı zamanla\n\n💡 Son taktik: Cardivo\nSaat takmadan nabzını ölçmek ister misin? Cardivo kamera ve flaşı kullanarak kalp atışını ölçer, sonuçlarını günlük olarak kaydeder.\n\n📲 Cardivo'yu indirmek için:\n1. App Store'a gir\n2. Arama kısmına \"Cardivo\" yaz\n3. İndir ve hemen ölç\n\n#hayathileleri #fyp #keşfet #iphone #apple #iphonetürkiye #cardivo #teknolojitaktikleri #iphonetaktikleri",
+  "publish_local": "2026-12-04T12:30:00",
+  "timezone": "Europe/Istanbul",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-04/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-04/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-04/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-04/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-04/post-1/05.jpg"
+  ],
+  "metricool_post_id": null
+}

@@ -567,6 +567,33 @@
         "sound-recognition",
         "assistive-access"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "share-wifi",
+        "silence-callers",
+        "privacy-report"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 2,
+      "theme": "messages",
+      "tips": [
+        "duplicates"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 3,
+      "theme": "productivity",
+      "tips": [
+        "listen-page",
+        "unit-convert"
+      ]
     }
   ]
 }
