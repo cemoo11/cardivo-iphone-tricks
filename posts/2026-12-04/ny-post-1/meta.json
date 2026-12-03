@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "account": "ny",
+  "post": 1,
+  "theme": "battery",
+  "tips": [
+    "auto-lock",
+    "bg-refresh",
+    "low-power",
+    "charge-limit",
+    "battery-percent",
+    "battery-health"
+  ],
+  "slides": 8,
+  "title": "6 iPhone battery features your NYC friends don't know",
+  "caption": "iPhone hacks I use every day in New York 🍎\nPart 76 of our daily NYC iPhone tips series.\n\nMore things your iPhone can do:\n• Swipe on the Calculator display to delete the last digit\n• Type an equation with = in Notes for instant answers\n• Pin your favorite chats at the top of Messages\n• Show your battery percentage in the status bar\n• Download offline maps before a trip\n• Hold a photo's subject to lift it off the background\n• Swipe left with three fingers to undo, right to redo\n\nGet Cardivo in 3 steps:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#manhattan #nycliving #iphonetricks #newyork #learnontiktok #iphonetipsandtricks #cardivo #iphonetips #iphonehacks",
+  "slot_et": "2026-12-04T07:30:00-05:00",
+  "due_at_utc": "2026-12-04T12:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/ny-post-1/08.jpg"
+  ],
+  "buffer_post_id": null
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "account": "main",
+  "post": 3,
+  "theme": "messages",
+  "tips": [
+    "recently-deleted",
+    "check-in",
+    "duplicates",
+    "lift-subject",
+    "undo-send"
+  ],
+  "slides": 7,
+  "title": "5 Messages & Photos settings to change on your iPhone right now",
+  "caption": "Little-known iPhone tricks that save you time ⏱️\nWhich one did you not know? Tell me below 👇\n\nMore hidden iPhone tricks:\n• Schedule a text with Send Later in Messages\n• Swipe on the Calculator display to delete the last digit\n• Share your Wi-Fi password by holding iPhones close\n• Type an equation with = in Notes for instant answers\n• Scan documents straight into Notes\n\nHow to download Cardivo on iPhone:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#iphonefeatures #ios26 #iphonehacks #iphonetips #iphonetricks #techtips #cardivo #iphone17",
+  "slot_et": "2026-12-04T22:00:00-05:00",
+  "due_at_utc": "2026-12-05T03:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-04/post-3/07.jpg"
+  ],
+  "buffer_post_id": null
+}

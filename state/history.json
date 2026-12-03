@@ -936,6 +936,39 @@
         "recently-deleted",
         "send-later"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 1,
+      "theme": "settings",
+      "tips": [
+        "reduce-white-point",
+        "lock-screen",
+        "home-search"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "loud-audio",
+        "medications",
+        "background-sounds",
+        "night-shift"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 3,
+      "theme": "messages",
+      "tips": [
+        "recently-deleted",
+        "check-in",
+        "duplicates",
+        "lift-subject",
+        "undo-send"
+      ]
     }
   ]
 }

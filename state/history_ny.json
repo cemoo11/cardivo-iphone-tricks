@@ -977,6 +977,44 @@
         "listen-page",
         "offline-maps"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "auto-lock",
+        "bg-refresh",
+        "low-power",
+        "charge-limit",
+        "battery-percent",
+        "battery-health"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "offline-maps",
+        "screen-distance",
+        "safety-check",
+        "live-listen",
+        "motion-cues"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "background-sounds",
+        "lock-screen",
+        "magnifier",
+        "silence-callers",
+        "night-shift",
+        "medications"
+      ]
     }
   ]
 }
