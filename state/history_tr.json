@@ -594,6 +594,35 @@
         "listen-page",
         "unit-convert"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "lift-subject",
+        "undo-send",
+        "recently-deleted"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 2,
+      "theme": "camera",
+      "tips": [
+        "live-text",
+        "quicktake"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 3,
+      "theme": "settings",
+      "tips": [
+        "reduce-white-point",
+        "led-flash",
+        "action-button"
+      ]
     }
   ]
 }
