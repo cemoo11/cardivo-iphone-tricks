@@ -1015,6 +1015,43 @@
         "night-shift",
         "medications"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "crash-detection",
+        "undo-send",
+        "assistive-access",
+        "find-my-offline",
+        "check-in",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "shortcuts-automation",
+        "control-center",
+        "double-space",
+        "privacy-report",
+        "stolen-device"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "send-later",
+        "three-finger-undo",
+        "medications",
+        "voice-isolation",
+        "emergency-sos"
+      ]
     }
   ]
 }

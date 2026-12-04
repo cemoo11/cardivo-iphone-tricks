@@ -969,6 +969,34 @@
         "lift-subject",
         "undo-send"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "duplicates",
+        "pin-chats"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "math-notes",
+        "unit-convert",
+        "listen-page",
+        "translate"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "post": 3,
+      "theme": "settings",
+      "tips": [
+        "action-button"
+      ]
     }
   ]
 }
