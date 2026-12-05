@@ -1052,6 +1052,45 @@
         "voice-isolation",
         "emergency-sos"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "sound-recognition",
+        "scan-docs",
+        "find-my-offline",
+        "listen-page",
+        "live-text",
+        "bold-text"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "emergency-sos",
+        "action-button",
+        "crash-detection",
+        "preserve-settings",
+        "background-sounds",
+        "medical-id"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "battery-percent",
+        "stolen-device",
+        "quicktake",
+        "grid-level",
+        "volume-shutter",
+        "burst"
+      ]
     }
   ]
 }

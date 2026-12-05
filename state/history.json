@@ -997,6 +997,40 @@
       "tips": [
         "action-button"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "namedrop",
+        "pin-chats",
+        "send-later",
+        "recently-deleted"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 2,
+      "theme": "privacy",
+      "tips": [
+        "hidden-album",
+        "passwords-app",
+        "stolen-device"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "charge-limit",
+        "auto-lock",
+        "battery-health",
+        "low-power",
+        "battery-percent",
+        "bg-refresh"
+      ]
     }
   ]
 }
