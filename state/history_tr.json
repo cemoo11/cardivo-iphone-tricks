@@ -623,6 +623,37 @@
         "led-flash",
         "action-button"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "double-space",
+        "shake-undo",
+        "calc-delete"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 2,
+      "theme": "battery",
+      "tips": [
+        "battery-health",
+        "charge-limit"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "post": 3,
+      "theme": "camera",
+      "tips": [
+        "live-text",
+        "measure",
+        "grid-level",
+        "burst",
+        "mirror-front"
+      ]
     }
   ]
 }
