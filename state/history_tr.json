@@ -654,6 +654,33 @@
         "burst",
         "mirror-front"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 1,
+      "theme": "productivity",
+      "tips": [
+        "offline-maps",
+        "translate"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 2,
+      "theme": "keyboard",
+      "tips": [
+        "one-hand-keyboard",
+        "three-finger-undo"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 3,
+      "theme": "privacy",
+      "tips": [
+        "silence-callers",
+        "share-wifi"
+      ]
     }
   ]
 }
