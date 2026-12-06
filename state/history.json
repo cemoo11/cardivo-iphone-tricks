@@ -1031,6 +1031,43 @@
         "battery-percent",
         "bg-refresh"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "precise-location",
+        "hidden-album",
+        "share-wifi",
+        "safety-check",
+        "silence-callers"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 2,
+      "theme": "accessibility",
+      "tips": [
+        "live-listen",
+        "sound-recognition",
+        "assistive-access",
+        "bold-text",
+        "voice-isolation"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 3,
+      "theme": "settings",
+      "tips": [
+        "drag-apps",
+        "dark-icons",
+        "app-library",
+        "control-center",
+        "lock-apps",
+        "back-tap"
+      ]
     }
   ]
 }

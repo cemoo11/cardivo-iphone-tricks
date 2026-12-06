@@ -1091,6 +1091,42 @@
         "volume-shutter",
         "burst"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "hide-my-email",
+        "home-search",
+        "emergency-sos",
+        "action-button",
+        "tap-top"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "medical-id",
+        "haptic-keyboard",
+        "crash-detection",
+        "led-flash",
+        "text-replacement"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "double-space",
+        "find-my-offline",
+        "silence-callers",
+        "hidden-album",
+        "lock-apps"
+      ]
     }
   ]
 }

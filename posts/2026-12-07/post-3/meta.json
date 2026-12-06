@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "account": "main",
+  "post": 3,
+  "theme": "settings",
+  "tips": [
+    "drag-apps",
+    "dark-icons",
+    "app-library",
+    "control-center",
+    "lock-apps",
+    "back-tap"
+  ],
+  "slides": 8,
+  "title": "6 iPhone settings hacks nobody told you about",
+  "caption": "Secret iPhone features hiding in Settings 🔍\nTag a friend who needs this.\n\nExtra tricks to try:\n• Scan documents straight into Notes\n• Swap contacts with NameDrop by holding two iPhones together\n• Edit or unsend an iMessage by holding it\n• Move many apps at once by tapping them while dragging\n• Swipe left with three fingers to undo, right to redo\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n\nHow to download Cardivo on iPhone:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphonehacks #iphonetricks #cardivo #iphonetips #lifehacks #iphonefeatures #foryou #techtips",
+  "slot_et": "2026-12-07T20:00:00-05:00",
+  "due_at_utc": "2026-12-08T01:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-07/post-3/08.jpg"
+  ],
+  "buffer_post_id": null
+}
