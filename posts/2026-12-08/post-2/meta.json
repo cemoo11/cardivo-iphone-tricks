@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "account": "main",
+  "post": 2,
+  "theme": "health",
+  "tips": [
+    "background-sounds",
+    "walking-steadiness",
+    "medications",
+    "loud-audio",
+    "screen-distance"
+  ],
+  "slides": 7,
+  "title": "5 underrated iPhone health features",
+  "caption": "iPhone hacks you'll actually use every day 👀\nComment the number you're turning on first.\n\nBonus iPhone hacks:\n• Tap the top of the screen to jump back to the top\n• Have Safari read any article out loud\n• Shake your iPhone to undo typing\n• Schedule a text with Send Later in Messages\n• Make the camera flash blink for notifications\n• Edit or unsend an iMessage by holding it\n\nGet Cardivo in 3 steps:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#cardivo #iphonetips #iphonehacks #lifehacks #iphone #techhacks #iphonetipsandtricks #iphonetricks",
+  "slot_et": "2026-12-08T13:00:00-05:00",
+  "due_at_utc": "2026-12-08T18:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-2/07.jpg"
+  ],
+  "buffer_post_id": null
+}

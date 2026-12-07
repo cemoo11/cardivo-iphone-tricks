@@ -1127,6 +1127,45 @@
         "hidden-album",
         "lock-apps"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 1,
+      "theme": "accessibility",
+      "tips": [
+        "live-listen",
+        "assistive-access",
+        "bold-text",
+        "voice-isolation",
+        "sound-recognition",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 2,
+      "theme": "messages",
+      "tips": [
+        "send-later",
+        "lift-subject",
+        "undo-send",
+        "namedrop",
+        "duplicates"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "safety-check",
+        "visual-lookup",
+        "one-hand-keyboard",
+        "app-library",
+        "share-wifi",
+        "back-tap",
+        "dark-icons"
+      ]
     }
   ]
 }

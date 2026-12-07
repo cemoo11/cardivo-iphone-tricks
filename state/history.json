@@ -1068,6 +1068,41 @@
         "lock-apps",
         "back-tap"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 1,
+      "theme": "safety",
+      "tips": [
+        "medical-id",
+        "emergency-sos",
+        "crash-detection",
+        "find-my-offline"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "background-sounds",
+        "walking-steadiness",
+        "medications",
+        "loud-audio",
+        "screen-distance"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "charge-limit",
+        "bg-refresh",
+        "auto-lock",
+        "battery-percent",
+        "battery-health"
+      ]
     }
   ]
 }

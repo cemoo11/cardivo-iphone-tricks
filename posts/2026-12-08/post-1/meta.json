@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "account": "main",
+  "post": 1,
+  "theme": "safety",
+  "tips": [
+    "medical-id",
+    "emergency-sos",
+    "crash-detection",
+    "find-my-offline"
+  ],
+  "slides": 6,
+  "title": "4 iPhone safety tricks you need to know",
+  "caption": "iPhone features you've been sleeping on 😳\nTag a friend who needs this.\n\nBonus iPhone hacks:\n• Use Text Replacement to type your email in two keystrokes\n• Move many apps at once by tapping them while dragging\n• Swipe left with three fingers to undo, right to redo\n• Recover deleted photos from Recently Deleted\n\nDownload Cardivo:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#hiddenfeatures #iphonetips #appletips #cardivo #fyp #iphonetricks #iphonehacks",
+  "slot_et": "2026-12-08T07:00:00-05:00",
+  "due_at_utc": "2026-12-08T12:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-08/post-1/06.jpg"
+  ],
+  "buffer_post_id": null
+}
