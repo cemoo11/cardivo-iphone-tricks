@@ -681,6 +681,35 @@
         "silence-callers",
         "share-wifi"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "one-hand-keyboard",
+        "three-finger-undo",
+        "text-replacement"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "listen-page",
+        "offline-maps"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "bg-refresh",
+        "charge-limit",
+        "battery-percent"
+      ]
     }
   ]
 }
