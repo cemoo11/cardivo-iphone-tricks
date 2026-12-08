@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "account": "main",
+  "post": 2,
+  "theme": "privacy",
+  "tips": [
+    "silence-callers",
+    "passwords-app"
+  ],
+  "slides": 4,
+  "title": "2 iPhone privacy hacks nobody told you about",
+  "caption": "The iPhone tricks Apple doesn't tell you about 👀\nComment the number you're turning on first.\n\nBonus iPhone hacks:\n• Tap the top of the screen to jump back to the top\n• Swipe down on the Home Screen to search anything\n• Edit or unsend an iMessage by holding it\n• Lock any app with Face ID by holding its icon\n\nGet Cardivo in 3 steps:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#apple #techhacks #cardivo #iphonefeatures #appletips #iphonehacks #iphone16 #iphonetips #iphonetricks",
+  "slot_et": "2026-12-09T13:00:00-05:00",
+  "due_at_utc": "2026-12-09T18:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-2/04.jpg"
+  ],
+  "buffer_post_id": null
+}

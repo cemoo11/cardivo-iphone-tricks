@@ -1166,6 +1166,46 @@
         "back-tap",
         "dark-icons"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "post": 1,
+      "theme": "productivity",
+      "tips": [
+        "math-notes",
+        "shortcuts-automation",
+        "unit-convert",
+        "hide-distracting",
+        "universal-clipboard",
+        "live-voicemail",
+        "focus-modes"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "post": 2,
+      "theme": "messages",
+      "tips": [
+        "recently-deleted",
+        "pin-chats",
+        "namedrop",
+        "duplicates",
+        "undo-send",
+        "lift-subject"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "medical-id",
+        "scan-docs",
+        "trackpad",
+        "quicktake",
+        "translate",
+        "magnifier"
+      ]
     }
   ]
 }

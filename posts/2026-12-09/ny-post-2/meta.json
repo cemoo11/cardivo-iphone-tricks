@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "account": "ny",
+  "post": 2,
+  "theme": "messages",
+  "tips": [
+    "recently-deleted",
+    "pin-chats",
+    "namedrop",
+    "duplicates",
+    "undo-send",
+    "lift-subject"
+  ],
+  "slides": 8,
+  "title": "6 iPhone Messages & Photos features your NYC friends don't know",
+  "caption": "NYC iPhone tips — part 92 🔥\nSave this for your next train ride.\n\nA few more iPhone tips:\n• Use Text Replacement to type your email in two keystrokes\n• Point your camera at text and copy it with Live Text\n• Press volume up to take a photo, hold it for video\n• Download offline maps before a trip\n• Swap contacts with NameDrop by holding two iPhones together\n• Swipe left with three fingers to undo, right to redo\n• Have Safari read any article out loud\n\nDownload Cardivo:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#ios #cardivo #iphonehacks #newyork #iphonetips #brooklyn #newyorkcity #iphonetricks #iphone17",
+  "slot_et": "2026-12-09T17:30:00-05:00",
+  "due_at_utc": "2026-12-09T22:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

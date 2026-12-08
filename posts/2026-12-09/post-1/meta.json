@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "account": "main",
+  "post": 1,
+  "theme": "camera",
+  "tips": [
+    "mirror-front",
+    "magnifier",
+    "volume-shutter",
+    "visual-lookup",
+    "live-text",
+    "measure"
+  ],
+  "slides": 8,
+  "title": "6 iPhone camera tricks you need to know",
+  "caption": "iPhone settings you need to change right now ⚙️\nTag a friend who needs this.\n\nMore hidden iPhone tricks:\n• Scan documents straight into Notes\n• Schedule a text with Send Later in Messages\n• Swipe down on the Home Screen to search anything\n• Press volume up to take a photo, hold it for video\n\nGet Cardivo in 3 steps:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphonetricks #cardivo #lifehacks #iphonetips #apple #iphonetipsandtricks #techhacks #hiddenfeatures #iphonehacks",
+  "slot_et": "2026-12-09T06:00:00-05:00",
+  "due_at_utc": "2026-12-09T11:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-09/post-1/08.jpg"
+  ],
+  "buffer_post_id": null
+}
