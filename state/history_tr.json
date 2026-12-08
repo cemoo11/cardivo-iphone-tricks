@@ -710,6 +710,36 @@
         "charge-limit",
         "battery-percent"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "live-text",
+        "visual-lookup",
+        "mirror-front",
+        "scan-docs"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "night-shift",
+        "motion-cues",
+        "background-sounds"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "post": 3,
+      "theme": "accessibility",
+      "tips": [
+        "eye-tracking",
+        "sound-recognition"
+      ]
     }
   ]
 }
