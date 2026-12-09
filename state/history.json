@@ -1137,6 +1137,40 @@
         "sound-recognition",
         "bold-text"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "hide-my-email",
+        "safety-check",
+        "silence-callers",
+        "passwords-app",
+        "share-wifi",
+        "privacy-report"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "loud-audio",
+        "night-shift",
+        "medications"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": 3,
+      "theme": "keyboard",
+      "tips": [
+        "calc-delete",
+        "trackpad",
+        "three-finger-undo",
+        "haptic-keyboard"
+      ]
     }
   ]
 }

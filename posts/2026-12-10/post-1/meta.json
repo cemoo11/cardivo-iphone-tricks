@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "account": "main",
+  "post": 1,
+  "theme": "privacy",
+  "tips": [
+    "hide-my-email",
+    "safety-check",
+    "silence-callers",
+    "passwords-app",
+    "share-wifi",
+    "privacy-report"
+  ],
+  "slides": 8,
+  "title": "6 hidden iPhone privacy features you're not using",
+  "caption": "Save this before you forget these iPhone hacks 📌\nTag a friend who needs this.\n\nExtra tricks to try:\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Swap contacts with NameDrop by holding two iPhones together\n• Shake your iPhone to undo typing\n• Turn on a camera grid and level for straighter photos\n• Lock any app with Face ID by holding its icon\n• Share your Wi-Fi password by holding iPhones close\n\nHow to get Cardivo 📲\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphone15 #iphonetricks #iphonetips #techhacks #techtips #iphonehacks #cardivo",
+  "slot_et": "2026-12-10T06:00:00-05:00",
+  "due_at_utc": "2026-12-10T11:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-1/08.jpg"
+  ],
+  "buffer_post_id": null
+}

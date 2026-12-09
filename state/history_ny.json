@@ -1206,6 +1206,47 @@
         "translate",
         "magnifier"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": 1,
+      "theme": "productivity",
+      "tips": [
+        "focus-modes",
+        "hide-distracting",
+        "universal-clipboard",
+        "live-voicemail",
+        "unit-convert",
+        "math-notes",
+        "listen-page"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "back-tap",
+        "reduce-white-point",
+        "dark-icons",
+        "home-search",
+        "app-library"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "measure",
+        "drag-apps",
+        "privacy-report",
+        "hidden-album",
+        "passwords-app",
+        "precise-location",
+        "share-wifi",
+        "quicktake"
+      ]
     }
   ]
 }

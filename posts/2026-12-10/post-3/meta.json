@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-10",
+  "account": "main",
+  "post": 3,
+  "theme": "keyboard",
+  "tips": [
+    "calc-delete",
+    "trackpad",
+    "three-finger-undo",
+    "haptic-keyboard"
+  ],
+  "slides": 6,
+  "title": "4 keyboard settings to change on your iPhone right now",
+  "caption": "Things your iPhone can do that you didn't know about ✨\nComment the number you're turning on first.\n\nBonus iPhone hacks:\n• Merge duplicate photos to free up storage\n• Convert currency right inside the Calculator\n• Schedule a text with Send Later in Messages\n• Have Safari read any article out loud\n• Swipe on the Calculator display to delete the last digit\n\nDownload Cardivo:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#iphonehacks #iphonetips #ios26 #smartphonetips #ios #cardivo #iphonetricks #hiddenfeatures",
+  "slot_et": "2026-12-10T22:00:00-05:00",
+  "due_at_utc": "2026-12-11T03:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-10/post-3/06.jpg"
+  ],
+  "buffer_post_id": null
+}
