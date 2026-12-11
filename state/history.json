@@ -1171,6 +1171,41 @@
         "three-finger-undo",
         "haptic-keyboard"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "shake-undo",
+        "dot-com",
+        "three-finger-undo",
+        "one-hand-keyboard",
+        "double-space"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "post": 2,
+      "theme": "camera",
+      "tips": [
+        "measure",
+        "volume-shutter",
+        "scan-docs",
+        "visual-lookup",
+        "magnifier"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "post": 3,
+      "theme": "productivity",
+      "tips": [
+        "focus-modes",
+        "unit-convert",
+        "listen-page",
+        "translate"
+      ]
     }
   ]
 }

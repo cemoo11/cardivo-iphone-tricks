@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "account": "ny",
+  "post": 1,
+  "theme": "privacy",
+  "tips": [
+    "precise-location",
+    "passwords-app",
+    "hidden-album",
+    "stolen-device",
+    "silence-callers",
+    "share-wifi"
+  ],
+  "slides": 8,
+  "title": "6 privacy settings every New Yorker should change today",
+  "caption": "Your subway commute just got better with these iPhone hacks 🚇\nSave this for your next train ride.\n\nBonus iPhone hacks:\n• Recover deleted photos from Recently Deleted\n• Edit or unsend an iMessage by holding it\n• Show your battery percentage in the status bar\n• Convert currency right inside the Calculator\n• Have Safari read any article out loud\n\nGet Cardivo in 3 steps:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#newyorkcity #cardivo #iphone15 #iphonetipsandtricks #manhattan #iphonetricks #iphonehacks #brooklyn #iphonetips",
+  "slot_et": "2026-12-11T07:30:00-05:00",
+  "due_at_utc": "2026-12-11T12:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-11/ny-post-1/08.jpg"
+  ],
+  "buffer_post_id": null
+}

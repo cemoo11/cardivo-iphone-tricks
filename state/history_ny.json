@@ -1247,6 +1247,46 @@
         "share-wifi",
         "quicktake"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "precise-location",
+        "passwords-app",
+        "hidden-album",
+        "stolen-device",
+        "silence-callers",
+        "share-wifi"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "lock-screen",
+        "offline-maps",
+        "live-voicemail",
+        "universal-clipboard",
+        "led-flash",
+        "drag-apps",
+        "hide-my-email"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "mirror-front",
+        "tap-top",
+        "hide-distracting",
+        "math-notes",
+        "focus-modes",
+        "back-tap"
+      ]
     }
   ]
 }
