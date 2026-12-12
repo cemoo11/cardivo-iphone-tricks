@@ -1242,6 +1242,41 @@
         "hidden-album",
         "stolen-device"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "duplicates",
+        "namedrop",
+        "lift-subject",
+        "check-in"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "app-library",
+        "tap-top",
+        "led-flash",
+        "lock-screen",
+        "dark-icons",
+        "action-button"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": 3,
+      "theme": "camera",
+      "tips": [
+        "live-text",
+        "grid-level",
+        "measure",
+        "visual-lookup"
+      ]
     }
   ]
 }

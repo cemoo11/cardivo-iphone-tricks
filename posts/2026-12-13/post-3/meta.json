@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "account": "main",
+  "post": 3,
+  "theme": "camera",
+  "tips": [
+    "live-text",
+    "grid-level",
+    "measure",
+    "visual-lookup"
+  ],
+  "slides": 6,
+  "title": "4 iPhone camera hacks nobody told you about",
+  "caption": "If you have an iPhone, you need to know these 👇\nSwipe through and save it for later.\n\nMore things your iPhone can do:\n• Tap the top of the screen to jump back to the top\n• Convert currency right inside the Calculator\n• Hold the space bar to turn your keyboard into a trackpad\n• Swipe down on the Home Screen to search anything\n• Type an equation with = in Notes for instant answers\n\nHow to download Cardivo on iPhone:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#iphonesettings #iphonetips #iphonetipsandtricks #iphonehacks #iphonetricks #hiddenfeatures #cardivo",
+  "slot_et": "2026-12-13T19:00:00-05:00",
+  "due_at_utc": "2026-12-14T00:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-13/post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-13/post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-13/post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-13/post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-13/post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-13/post-3/06.jpg"
+  ],
+  "buffer_post_id": null
+}

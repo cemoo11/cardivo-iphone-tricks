@@ -1328,6 +1328,47 @@
         "mirror-front",
         "preserve-settings"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "passwords-app",
+        "hide-my-email",
+        "drag-apps",
+        "control-center",
+        "lock-apps",
+        "privacy-report"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "magnifier",
+        "app-library",
+        "safety-check",
+        "reduce-white-point",
+        "action-button",
+        "measure",
+        "precise-location"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "live-text",
+        "led-flash",
+        "volume-shutter",
+        "burst",
+        "mirror-front",
+        "preserve-settings",
+        "scan-docs"
+      ]
     }
   ]
 }
