@@ -1206,6 +1206,42 @@
         "listen-page",
         "translate"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "post": 1,
+      "theme": "settings",
+      "tips": [
+        "action-button",
+        "back-tap",
+        "lock-apps",
+        "home-search",
+        "reduce-white-point"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "post": 2,
+      "theme": "battery",
+      "tips": [
+        "bg-refresh",
+        "charge-limit",
+        "battery-health",
+        "auto-lock"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "post": 3,
+      "theme": "privacy",
+      "tips": [
+        "safety-check",
+        "precise-location",
+        "hide-my-email",
+        "privacy-report",
+        "hidden-album",
+        "stolen-device"
+      ]
     }
   ]
 }

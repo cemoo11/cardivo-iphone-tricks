@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "dot-com",
+    "haptic-keyboard",
+    "pin-chats",
+    "recently-deleted",
+    "scan-docs"
+  ],
+  "slides": 7,
+  "title": "5 iPhone tricks I learned living in New York",
+  "caption": "Try these on the train today 🚇\nTag a New Yorker who needs this.\n\nMore things your iPhone can do:\n• Merge duplicate photos to free up storage\n• Hold a photo's subject to lift it off the background\n• Type an equation with = in Notes for instant answers\n• Use Text Replacement to type your email in two keystrokes\n• Lock any app with Face ID by holding its icon\n• Swap contacts with NameDrop by holding two iPhones together\n• Recover deleted photos from Recently Deleted\n\nHow to get Cardivo 📲\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#iphonetips #ios #newyorkcity #brooklyn #iphonehacks #nyctiktok #cardivo #iphonetricks #iphonesettings",
+  "slot_et": "2026-12-12T14:30:00-05:00",
+  "due_at_utc": "2026-12-12T19:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/ny-post-2/07.jpg"
+  ],
+  "buffer_post_id": null
+}

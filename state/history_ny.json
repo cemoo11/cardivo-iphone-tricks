@@ -1287,6 +1287,47 @@
         "focus-modes",
         "back-tap"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "check-in",
+        "duplicates",
+        "visual-lookup",
+        "burst",
+        "volume-shutter",
+        "shake-undo",
+        "calc-delete",
+        "text-replacement"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "dot-com",
+        "haptic-keyboard",
+        "pin-chats",
+        "recently-deleted",
+        "scan-docs"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "one-hand-keyboard",
+        "lift-subject",
+        "translate",
+        "quicktake",
+        "grid-level",
+        "mirror-front",
+        "preserve-settings"
+      ]
     }
   ]
 }

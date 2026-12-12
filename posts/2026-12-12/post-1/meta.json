@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "account": "main",
+  "post": 1,
+  "theme": "settings",
+  "tips": [
+    "action-button",
+    "back-tap",
+    "lock-apps",
+    "home-search",
+    "reduce-white-point"
+  ],
+  "slides": 7,
+  "title": "5 iPhone settings hacks nobody told you about",
+  "caption": "iPhone hacks you'll actually use every day 👀\nSave this and try them today.\n\nExtra tricks to try:\n• Point your camera at text and copy it with Live Text\n• Share your Wi-Fi password by holding iPhones close\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Download offline maps before a trip\n• Use Text Replacement to type your email in two keystrokes\n\nHow to download Cardivo on iPhone:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#techtips #iphonetricks #iphonehacks #techhacks #iphonesettings #cardivo #iphonetips",
+  "slot_et": "2026-12-12T11:00:00-05:00",
+  "due_at_utc": "2026-12-12T16:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-12/post-1/07.jpg"
+  ],
+  "buffer_post_id": null
+}
