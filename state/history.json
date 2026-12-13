@@ -1277,6 +1277,38 @@
         "measure",
         "visual-lookup"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "grid-level",
+        "burst",
+        "mirror-front"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": 2,
+      "theme": "accessibility",
+      "tips": [
+        "bold-text",
+        "assistive-access",
+        "voice-isolation",
+        "live-listen",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": 3,
+      "theme": "safety",
+      "tips": [
+        "crash-detection",
+        "medical-id",
+        "emergency-sos"
+      ]
     }
   ]
 }

@@ -1369,6 +1369,48 @@
         "preserve-settings",
         "scan-docs"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "dot-com",
+        "trackpad",
+        "double-space",
+        "calc-delete",
+        "shake-undo",
+        "haptic-keyboard"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "check-in",
+        "three-finger-undo",
+        "recently-deleted",
+        "namedrop",
+        "send-later",
+        "sound-recognition",
+        "pin-chats"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "eye-tracking",
+        "live-listen",
+        "bold-text",
+        "assistive-access",
+        "voice-isolation",
+        "grid-level",
+        "volume-shutter",
+        "live-text"
+      ]
     }
   ]
 }
