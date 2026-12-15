@@ -1309,6 +1309,39 @@
         "medical-id",
         "emergency-sos"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "post": 1,
+      "theme": "health",
+      "tips": [
+        "motion-cues",
+        "screen-distance",
+        "walking-steadiness",
+        "background-sounds",
+        "night-shift",
+        "sleep-schedule"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "home-search",
+        "lock-screen",
+        "lock-apps",
+        "dark-icons"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "post": 3,
+      "theme": "accessibility",
+      "tips": [
+        "eye-tracking",
+        "assistive-access"
+      ]
     }
   ]
 }

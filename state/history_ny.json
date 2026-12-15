@@ -1411,6 +1411,44 @@
         "volume-shutter",
         "live-text"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "loud-audio",
+        "reduce-white-point",
+        "auto-lock",
+        "control-center",
+        "battery-health",
+        "charge-limit"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "walking-steadiness",
+        "screen-distance",
+        "sleep-schedule",
+        "motion-cues",
+        "night-shift"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "lock-apps",
+        "low-power",
+        "lock-screen",
+        "home-search",
+        "bg-refresh",
+        "dark-icons"
+      ]
     }
   ]
 }
