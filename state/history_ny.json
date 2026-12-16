@@ -1449,6 +1449,46 @@
         "bg-refresh",
         "dark-icons"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "night-shift",
+        "sleep-schedule",
+        "measure",
+        "shake-undo",
+        "visual-lookup",
+        "three-finger-undo"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "one-hand-keyboard",
+        "walking-steadiness",
+        "dot-com",
+        "calc-delete",
+        "background-sounds",
+        "loud-audio"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "trackpad",
+        "text-replacement",
+        "tap-top",
+        "grid-level",
+        "burst",
+        "mirror-front",
+        "preserve-settings"
+      ]
     }
   ]
 }

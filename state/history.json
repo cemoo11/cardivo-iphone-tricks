@@ -1342,6 +1342,43 @@
         "eye-tracking",
         "assistive-access"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "calc-delete",
+        "haptic-keyboard",
+        "double-space",
+        "dot-com",
+        "trackpad"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "reduce-white-point",
+        "tap-top",
+        "back-tap",
+        "app-library",
+        "led-flash",
+        "control-center"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "post": 3,
+      "theme": "productivity",
+      "tips": [
+        "shortcuts-automation",
+        "universal-clipboard",
+        "focus-modes",
+        "translate",
+        "unit-convert"
+      ]
     }
   ]
 }
