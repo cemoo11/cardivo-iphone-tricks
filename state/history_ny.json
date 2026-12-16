@@ -1489,6 +1489,46 @@
         "mirror-front",
         "preserve-settings"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "post": 1,
+      "theme": "health",
+      "tips": [
+        "walking-steadiness",
+        "loud-audio",
+        "motion-cues",
+        "screen-distance",
+        "sleep-schedule",
+        "medications"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "post": 2,
+      "theme": "battery",
+      "tips": [
+        "charge-limit",
+        "battery-health",
+        "bg-refresh",
+        "battery-percent",
+        "auto-lock",
+        "low-power"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "listen-page",
+        "shortcuts-automation",
+        "translate",
+        "unit-convert",
+        "offline-maps",
+        "live-text",
+        "magnifier"
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "account": "ny",
+  "post": 2,
+  "theme": "battery",
+  "tips": [
+    "charge-limit",
+    "battery-health",
+    "bg-refresh",
+    "battery-percent",
+    "auto-lock",
+    "low-power"
+  ],
+  "slides": 8,
+  "title": "6 battery settings every New Yorker should change today",
+  "caption": "NYC iPhone tips — part 116 🔥\nTag a New Yorker who needs this.\n\nMore hidden iPhone tricks:\n• Swipe left with three fingers to undo, right to redo\n• Merge duplicate photos to free up storage\n• Move many apps at once by tapping them while dragging\n• Edit or unsend an iMessage by holding it\n• Make the camera flash blink for notifications\n• Have Safari read any article out loud\n• Lock any app with Face ID by holding its icon\n\nDownload Cardivo:\n1. Open the App Store\n2. Type \"Cardivo\" in the search bar\n3. Tap Get and open the app\n\n#cardivo #manhattan #nyctiktok #iphone #smartphonetips #iphonetricks #iphonehacks #brooklyn #iphonetips",
+  "slot_et": "2026-12-17T12:30:00-05:00",
+  "due_at_utc": "2026-12-17T17:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-17/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

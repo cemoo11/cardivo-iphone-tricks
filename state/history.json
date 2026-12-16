@@ -1379,6 +1379,39 @@
         "translate",
         "unit-convert"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "dot-com",
+        "one-hand-keyboard",
+        "shake-undo",
+        "calc-delete",
+        "text-replacement"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "post": 2,
+      "theme": "safety",
+      "tips": [
+        "emergency-sos",
+        "crash-detection"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "post": 3,
+      "theme": "messages",
+      "tips": [
+        "check-in",
+        "namedrop",
+        "pin-chats",
+        "undo-send",
+        "recently-deleted"
+      ]
     }
   ]
 }
