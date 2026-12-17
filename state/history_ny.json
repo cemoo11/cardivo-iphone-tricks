@@ -1529,6 +1529,46 @@
         "live-text",
         "magnifier"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "auto-lock",
+        "battery-percent",
+        "battery-health",
+        "low-power",
+        "charge-limit",
+        "bg-refresh"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "medications",
+        "lock-screen",
+        "motion-cues",
+        "silence-callers",
+        "live-listen",
+        "safety-check",
+        "background-sounds"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "offline-maps",
+        "screen-distance",
+        "night-shift",
+        "magnifier",
+        "measure",
+        "visual-lookup"
+      ]
     }
   ]
 }

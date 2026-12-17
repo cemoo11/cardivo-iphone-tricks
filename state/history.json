@@ -1412,6 +1412,40 @@
         "undo-send",
         "recently-deleted"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "check-in",
+        "recently-deleted",
+        "send-later",
+        "duplicates",
+        "undo-send",
+        "lift-subject"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "post": 2,
+      "theme": "camera",
+      "tips": [
+        "mirror-front",
+        "magnifier",
+        "volume-shutter",
+        "scan-docs",
+        "preserve-settings"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "post": 3,
+      "theme": "keyboard",
+      "tips": [
+        "shake-undo",
+        "three-finger-undo"
+      ]
     }
   ]
 }
