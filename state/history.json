@@ -1446,6 +1446,39 @@
         "shake-undo",
         "three-finger-undo"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "burst",
+        "live-text"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "shortcuts-automation",
+        "listen-page",
+        "universal-clipboard",
+        "live-voicemail",
+        "unit-convert"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "post": 3,
+      "theme": "messages",
+      "tips": [
+        "pin-chats",
+        "undo-send",
+        "send-later",
+        "lift-subject",
+        "duplicates"
+      ]
     }
   ]
 }

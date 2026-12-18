@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "privacy-report",
+    "double-space",
+    "control-center",
+    "emergency-sos",
+    "voice-isolation",
+    "check-in"
+  ],
+  "slides": 8,
+  "title": "6 iPhone hacks for busy New Yorkers",
+  "caption": "Things your iPhone can do that most New Yorkers don't know 👀\nPart 122 of our daily NYC iPhone tips series.\n\nBonus iPhone hacks:\n• Pin your favorite chats at the top of Messages\n• Lock any app with Face ID by holding its icon\n• Shake your iPhone to undo typing\n• Swap contacts with NameDrop by holding two iPhones together\n• Merge duplicate photos to free up storage\n• Move many apps at once by tapping them while dragging\n\nHow to get Cardivo 📲\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#techtok #brooklyn #iphonehacks #iphonetips #techhacks #newyork #newyorkcity #cardivo #iphonetricks",
+  "slot_et": "2026-12-19T14:30:00-05:00",
+  "due_at_utc": "2026-12-19T19:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-19/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

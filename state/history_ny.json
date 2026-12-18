@@ -1569,6 +1569,44 @@
         "measure",
         "visual-lookup"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "stolen-device",
+        "three-finger-undo",
+        "crash-detection",
+        "medications",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "privacy-report",
+        "double-space",
+        "control-center",
+        "emergency-sos",
+        "voice-isolation",
+        "check-in"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "send-later",
+        "undo-send",
+        "shortcuts-automation",
+        "find-my-offline",
+        "assistive-access",
+        "trackpad"
+      ]
     }
   ]
 }
