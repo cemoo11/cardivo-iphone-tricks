@@ -1607,6 +1607,49 @@
         "assistive-access",
         "trackpad"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "medical-id",
+        "crash-detection",
+        "stolen-device",
+        "bold-text",
+        "background-sounds",
+        "emergency-sos",
+        "action-button",
+        "listen-page"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "battery-percent",
+        "find-my-offline",
+        "sound-recognition",
+        "quicktake",
+        "grid-level",
+        "volume-shutter",
+        "burst"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "preserve-settings",
+        "live-text",
+        "scan-docs",
+        "text-replacement",
+        "shake-undo",
+        "one-hand-keyboard",
+        "calc-delete"
+      ]
     }
   ]
 }

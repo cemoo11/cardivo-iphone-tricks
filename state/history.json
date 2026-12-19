@@ -1479,6 +1479,41 @@
         "lift-subject",
         "duplicates"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "double-space",
+        "haptic-keyboard",
+        "trackpad",
+        "one-hand-keyboard",
+        "text-replacement"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": 2,
+      "theme": "camera",
+      "tips": [
+        "quicktake",
+        "scan-docs",
+        "grid-level",
+        "burst"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "auto-lock",
+        "battery-percent",
+        "battery-health",
+        "low-power",
+        "bg-refresh"
+      ]
     }
   ]
 }

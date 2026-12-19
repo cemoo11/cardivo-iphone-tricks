@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "account": "main",
+  "post": 1,
+  "theme": "keyboard",
+  "tips": [
+    "double-space",
+    "haptic-keyboard",
+    "trackpad",
+    "one-hand-keyboard",
+    "text-replacement"
+  ],
+  "slides": 7,
+  "title": "5 underrated iPhone keyboard features",
+  "caption": "Your iPhone is way smarter than you think 🧠\nWhich one did you not know? Tell me below 👇\n\nMore hidden iPhone tricks:\n• Scan documents straight into Notes\n• Swipe on the Calculator display to delete the last digit\n• Move many apps at once by tapping them while dragging\n• Use Text Replacement to type your email in two keystrokes\n• Share your Wi-Fi password by holding iPhones close\n• Press volume up to take a photo, hold it for video\n\nGet Cardivo in 3 steps:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#cardivo #iphonehacks #iphonetips #techhacks #iphonetricks #hiddenfeatures #foryou #techtips",
+  "slot_et": "2026-12-20T09:00:00-05:00",
+  "due_at_utc": "2026-12-20T14:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-20/post-1/07.jpg"
+  ],
+  "buffer_post_id": null
+}
