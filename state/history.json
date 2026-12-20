@@ -1514,6 +1514,38 @@
         "low-power",
         "bg-refresh"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "quicktake",
+        "preserve-settings"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "post": 2,
+      "theme": "accessibility",
+      "tips": [
+        "bold-text",
+        "live-listen",
+        "sound-recognition",
+        "assistive-access"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "post": 3,
+      "theme": "productivity",
+      "tips": [
+        "live-voicemail",
+        "hide-distracting",
+        "offline-maps",
+        "translate",
+        "listen-page"
+      ]
     }
   ]
 }

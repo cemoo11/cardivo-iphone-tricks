@@ -1650,6 +1650,45 @@
         "one-hand-keyboard",
         "calc-delete"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "crash-detection",
+        "haptic-keyboard",
+        "lock-apps",
+        "hide-my-email",
+        "hidden-album",
+        "emergency-sos",
+        "action-button",
+        "led-flash"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "silence-callers",
+        "home-search",
+        "tap-top",
+        "medical-id",
+        "find-my-offline"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "double-space",
+        "text-replacement",
+        "three-finger-undo",
+        "dot-com",
+        "back-tap"
+      ]
     }
   ]
 }
