@@ -1689,6 +1689,46 @@
         "dot-com",
         "back-tap"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "lift-subject",
+        "share-wifi",
+        "live-listen",
+        "sound-recognition",
+        "safety-check",
+        "duplicates",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "voice-isolation",
+        "undo-send",
+        "app-library",
+        "assistive-access",
+        "bold-text",
+        "dark-icons"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "send-later",
+        "namedrop",
+        "visual-lookup",
+        "one-hand-keyboard",
+        "double-space",
+        "haptic-keyboard"
+      ]
     }
   ]
 }

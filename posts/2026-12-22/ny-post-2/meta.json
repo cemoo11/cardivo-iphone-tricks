@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "voice-isolation",
+    "undo-send",
+    "app-library",
+    "assistive-access",
+    "bold-text",
+    "dark-icons"
+  ],
+  "slides": 8,
+  "title": "6 iPhone tricks every New Yorker should know",
+  "caption": "Try these on the train today 🚇\nSend this to your NYC group chat.\n\nExtra tricks to try:\n• Shake your iPhone to undo typing\n• Merge duplicate photos to free up storage\n• Swap contacts with NameDrop by holding two iPhones together\n• Point your camera at text and copy it with Live Text\n• Hold the space bar to turn your keyboard into a trackpad\n\nWant Cardivo? Here's how 👇\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#cardivo #iphonetips #nyc #iphonetricks #apple #nyctiktok #fyp #iphonehacks #newyorkcity",
+  "slot_et": "2026-12-22T12:30:00-05:00",
+  "due_at_utc": "2026-12-22T17:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-22/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

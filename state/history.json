@@ -1546,6 +1546,36 @@
         "translate",
         "listen-page"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "post": 1,
+      "theme": "messages",
+      "tips": [
+        "pin-chats",
+        "send-later",
+        "namedrop",
+        "recently-deleted"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "motion-cues",
+        "sleep-schedule",
+        "screen-distance"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "post": 3,
+      "theme": "productivity",
+      "tips": [
+        "universal-clipboard",
+        "hide-distracting"
+      ]
     }
   ]
 }
