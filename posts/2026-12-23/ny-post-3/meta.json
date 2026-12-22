@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "account": "ny",
+  "post": 3,
+  "theme": "mixed",
+  "tips": [
+    "namedrop",
+    "translate",
+    "medical-id",
+    "quicktake",
+    "scan-docs",
+    "magnifier"
+  ],
+  "slides": 8,
+  "title": "6 iPhone features your NYC friends don't know",
+  "caption": "New York, save this before your next commute 📌\nSave this for your next train ride.\n\nMore hidden iPhone tricks:\n• Download offline maps before a trip\n• Point your camera at text and copy it with Live Text\n• Swipe down on the Home Screen to search anything\n• Edit or unsend an iMessage by holding it\n• Turn on a camera grid and level for straighter photos\n• Shake your iPhone to undo typing\n• Recover deleted photos from Recently Deleted\n\nDownload Cardivo:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#cardivo #techhacks #smartphonetips #newyorkcity #nyc #manhattan #iphonetips #iphonehacks #iphonetricks",
+  "slot_et": "2026-12-23T21:30:00-05:00",
+  "due_at_utc": "2026-12-24T02:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-23/ny-post-3/08.jpg"
+  ],
+  "buffer_post_id": null
+}

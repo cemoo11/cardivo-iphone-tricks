@@ -1729,6 +1729,45 @@
         "double-space",
         "haptic-keyboard"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "undo-send",
+        "live-voicemail",
+        "lift-subject",
+        "recently-deleted",
+        "duplicates",
+        "pin-chats",
+        "universal-clipboard"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "focus-modes",
+        "shortcuts-automation",
+        "unit-convert",
+        "math-notes",
+        "hide-distracting"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "namedrop",
+        "translate",
+        "medical-id",
+        "quicktake",
+        "scan-docs",
+        "magnifier"
+      ]
     }
   ]
 }

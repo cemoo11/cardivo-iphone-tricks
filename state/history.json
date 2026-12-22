@@ -1576,6 +1576,43 @@
         "universal-clipboard",
         "hide-distracting"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 1,
+      "theme": "productivity",
+      "tips": [
+        "math-notes",
+        "focus-modes",
+        "offline-maps",
+        "hide-distracting",
+        "shortcuts-automation"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 2,
+      "theme": "camera",
+      "tips": [
+        "visual-lookup",
+        "measure",
+        "quicktake",
+        "volume-shutter",
+        "preserve-settings"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 3,
+      "theme": "battery",
+      "tips": [
+        "battery-percent",
+        "auto-lock",
+        "bg-refresh",
+        "charge-limit",
+        "battery-health",
+        "low-power"
+      ]
     }
   ]
 }
