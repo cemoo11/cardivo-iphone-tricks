@@ -1613,6 +1613,36 @@
         "battery-health",
         "low-power"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "hidden-album",
+        "passwords-app",
+        "privacy-report"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "offline-maps",
+        "math-notes",
+        "live-voicemail"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 3,
+      "theme": "keyboard",
+      "tips": [
+        "text-replacement",
+        "haptic-keyboard",
+        "three-finger-undo"
+      ]
     }
   ]
 }

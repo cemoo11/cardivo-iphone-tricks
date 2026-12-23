@@ -1768,6 +1768,43 @@
         "scan-docs",
         "magnifier"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 1,
+      "theme": "settings",
+      "tips": [
+        "reduce-white-point",
+        "home-search",
+        "back-tap",
+        "drag-apps",
+        "dark-icons"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "focus-modes",
+        "unit-convert",
+        "universal-clipboard",
+        "hide-distracting",
+        "listen-page"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "privacy-report",
+        "passwords-app",
+        "app-library",
+        "hidden-album",
+        "share-wifi",
+        "math-notes"
+      ]
     }
   ]
 }

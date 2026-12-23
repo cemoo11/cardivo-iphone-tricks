@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "account": "main",
+  "post": 1,
+  "theme": "privacy",
+  "tips": [
+    "hidden-album",
+    "passwords-app",
+    "privacy-report"
+  ],
+  "slides": 5,
+  "title": "3 hidden iPhone privacy features you're not using",
+  "caption": "Little-known iPhone tricks that save you time ⏱️\nPart 148 of our daily iPhone tips series.\n\nMore things your iPhone can do:\n• Swap contacts with NameDrop by holding two iPhones together\n• Swipe down on the Home Screen to search anything\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Schedule a text with Send Later in Messages\n• Pin your favorite chats at the top of Messages\n• Edit or unsend an iMessage by holding it\n\nGet Cardivo in 3 steps:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#learnontiktok #techhacks #cardivo #iphone15 #iphonetips #iphonehacks #iphonetricks #ios26",
+  "slot_et": "2026-12-24T06:00:00-05:00",
+  "due_at_utc": "2026-12-24T11:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-24/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-24/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-24/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-24/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-24/post-1/05.jpg"
+  ],
+  "buffer_post_id": null
+}
