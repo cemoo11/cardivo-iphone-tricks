@@ -740,6 +740,67 @@
         "eye-tracking",
         "sound-recognition"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 1,
+      "theme": "settings",
+      "tips": [
+        "back-tap",
+        "reduce-white-point",
+        "dark-icons",
+        "led-flash"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 2,
+      "theme": "accessibility",
+      "tips": [
+        "assistive-access",
+        "eye-tracking",
+        "live-listen",
+        "sound-recognition"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "post": 3,
+      "theme": "safety",
+      "tips": [
+        "crash-detection",
+        "emergency-sos"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "battery-percent",
+        "charge-limit"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "lock-apps",
+        "action-button",
+        "drag-apps"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "post": 3,
+      "theme": "privacy",
+      "tips": [
+        "stolen-device",
+        "silence-callers",
+        "share-wifi",
+        "privacy-report"
+      ]
     }
   ]
 }

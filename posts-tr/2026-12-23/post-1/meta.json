@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-23",
+  "post": 1,
+  "theme": "settings",
+  "tips": [
+    "back-tap",
+    "reduce-white-point",
+    "dark-icons",
+    "led-flash"
+  ],
+  "slides": 6,
+  "title": "iPhone'da kimsenin bilmediği özellikler 👀",
+  "caption": "iPhone'unda hemen açman gereken ayarlar ⚙️\nBilmeyen bir arkadaşına gönder 📤\n\n📱 Bunları da dene:\n• Boşluk tuşuna basılı tut → klavye trackpad'e dönüşür\n• Notlar'da belge tara → anında PDF\n• Beyaz Noktayı Azalt → ekran en düşükten de karanlık\n• Kamerayı yazıya tut → Canlı Metin ile kopyala\n• Şarjı %80'de sınırla → pil daha geç yıpranır\n• Hesap makinesinde sayının üstünde kaydır → son rakam silinir\n\n💡 Son taktik: Cardivo\nSaat takmadan nabzını ölçmek ister misin? Cardivo kamera ve flaşı kullanarak kalp atışını ölçer, sonuçlarını günlük olarak kaydeder.\n\n👉 İndirmesi 10 saniye:\nApp Store › \"Cardivo\" ara › Al\n\n#iphonetaktikleri #teknolojitaktikleri #telefontaktikleri #cardivo #iphone #keşfetteyiz #keşfet",
+  "publish_local": "2026-12-23T12:30:00",
+  "timezone": "Europe/Istanbul",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-23/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-23/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-23/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-23/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-23/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts-tr/2026-12-23/post-1/06.jpg"
+  ],
+  "metricool_post_id": null
+}
