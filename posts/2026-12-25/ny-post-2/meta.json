@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "tap-top",
+    "lock-screen",
+    "led-flash",
+    "back-tap",
+    "stolen-device",
+    "silence-callers"
+  ],
+  "slides": 8,
+  "title": "6 iPhone tricks every New Yorker should know",
+  "caption": "Your subway commute just got better with these iPhone hacks 🚇\nTag a New Yorker who needs this.\n\nBonus iPhone hacks:\n• Tap the top of the screen to jump back to the top\n• Share your Wi-Fi password by holding iPhones close\n• Press volume up to take a photo, hold it for video\n• Download offline maps before a trip\n• Swap contacts with NameDrop by holding two iPhones together\n\nHow to get Cardivo 📲\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#cardivo #iphonesettings #iphonetricks #iphonehacks #apple #manhattan #iphonetips #newyorkcity #nyctiktok",
+  "slot_et": "2026-12-25T12:30:00-05:00",
+  "due_at_utc": "2026-12-25T17:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

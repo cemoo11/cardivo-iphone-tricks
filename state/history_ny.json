@@ -1805,6 +1805,45 @@
         "share-wifi",
         "math-notes"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": 1,
+      "theme": "productivity",
+      "tips": [
+        "offline-maps",
+        "focus-modes",
+        "universal-clipboard",
+        "live-voicemail",
+        "math-notes",
+        "hide-distracting"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "tap-top",
+        "lock-screen",
+        "led-flash",
+        "back-tap",
+        "stolen-device",
+        "silence-callers"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "drag-apps",
+        "hide-my-email",
+        "hidden-album",
+        "passwords-app",
+        "precise-location",
+        "share-wifi"
+      ]
     }
   ]
 }

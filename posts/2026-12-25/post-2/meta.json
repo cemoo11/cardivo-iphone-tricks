@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "account": "main",
+  "post": 2,
+  "theme": "privacy",
+  "tips": [
+    "hide-my-email",
+    "safety-check",
+    "privacy-report",
+    "passwords-app"
+  ],
+  "slides": 6,
+  "title": "4 privacy settings to change on your iPhone right now",
+  "caption": "iOS tips every iPhone user should know 📲\nSend this to someone who still doesn't know.\n\nMore things your iPhone can do:\n• Hold a photo's subject to lift it off the background\n• Have Safari read any article out loud\n• Swipe left with three fingers to undo, right to redo\n• Tap the top of the screen to jump back to the top\n• Lock any app with Face ID by holding its icon\n• Share your Wi-Fi password by holding iPhones close\n\nDownload Cardivo:\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#ios26 #iphone #iphonetricks #techhacks #iphonehacks #smartphonetips #cardivo #iphonetips",
+  "slot_et": "2026-12-25T18:00:00-05:00",
+  "due_at_utc": "2026-12-25T23:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-25/post-2/06.jpg"
+  ],
+  "buffer_post_id": null
+}

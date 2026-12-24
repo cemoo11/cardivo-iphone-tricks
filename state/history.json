@@ -1643,6 +1643,38 @@
         "haptic-keyboard",
         "three-finger-undo"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "one-hand-keyboard",
+        "trackpad",
+        "dot-com",
+        "shake-undo"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": 2,
+      "theme": "privacy",
+      "tips": [
+        "hide-my-email",
+        "safety-check",
+        "privacy-report",
+        "passwords-app"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "post": 3,
+      "theme": "safety",
+      "tips": [
+        "find-my-offline",
+        "emergency-sos",
+        "crash-detection"
+      ]
     }
   ]
 }
