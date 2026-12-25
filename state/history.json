@@ -1675,6 +1675,38 @@
         "emergency-sos",
         "crash-detection"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "post": 1,
+      "theme": "camera",
+      "tips": [
+        "live-text",
+        "volume-shutter",
+        "mirror-front",
+        "measure"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "post": 2,
+      "theme": "settings",
+      "tips": [
+        "reduce-white-point",
+        "app-library",
+        "home-search"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "post": 3,
+      "theme": "privacy",
+      "tips": [
+        "hidden-album",
+        "passwords-app",
+        "silence-callers",
+        "stolen-device"
+      ]
     }
   ]
 }

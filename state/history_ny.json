@@ -1844,6 +1844,46 @@
         "precise-location",
         "share-wifi"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "pin-chats",
+        "check-in",
+        "duplicates",
+        "live-voicemail",
+        "precise-location",
+        "translate",
+        "quicktake"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "mirror-front",
+        "lift-subject",
+        "recently-deleted",
+        "grid-level",
+        "volume-shutter"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "burst",
+        "preserve-settings",
+        "scan-docs",
+        "measure",
+        "visual-lookup",
+        "trackpad",
+        "text-replacement"
+      ]
     }
   ]
 }
