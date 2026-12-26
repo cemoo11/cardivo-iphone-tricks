@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "account": "main",
+  "post": 2,
+  "theme": "privacy",
+  "tips": [
+    "stolen-device",
+    "share-wifi"
+  ],
+  "slides": 4,
+  "title": "2 underrated iPhone privacy features",
+  "caption": "iPhone settings you need to change right now ⚙️\nSwipe through and save it for later.\n\nExtra tricks to try:\n• Lock any app with Face ID by holding its icon\n• Tap the top of the screen to jump back to the top\n• Press volume up to take a photo, hold it for video\n• Convert currency right inside the Calculator\n• Move many apps at once by tapping them while dragging\n• Merge duplicate photos to free up storage\n\nHow to download Cardivo on iPhone:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#iphonetips #ios26 #appletips #iphonetricks #techtok #iphonehacks #cardivo",
+  "slot_et": "2026-12-27T13:00:00-05:00",
+  "due_at_utc": "2026-12-27T18:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-2/04.jpg"
+  ],
+  "buffer_post_id": null
+}

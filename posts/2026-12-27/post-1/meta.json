@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "account": "main",
+  "post": 1,
+  "theme": "accessibility",
+  "tips": [
+    "voice-isolation",
+    "live-listen",
+    "sound-recognition",
+    "eye-tracking",
+    "bold-text"
+  ],
+  "slides": 7,
+  "title": "5 hidden iPhone accessibility features you're not using",
+  "caption": "iPhone tips and tricks I wish I knew sooner 📱\nTag a friend who needs this.\n\nBonus iPhone hacks:\n• Press volume up to take a photo, hold it for video\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Edit or unsend an iMessage by holding it\n• Move many apps at once by tapping them while dragging\n• Hold the period key in Safari for .com, .net and .org\n• Type an equation with = in Notes for instant answers\n\nGet Cardivo in 3 steps:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphonetricks #hiddenfeatures #iphone17 #cardivo #iphonetips #iphone #techtok #iphonehacks #smartphonetips",
+  "slot_et": "2026-12-27T09:00:00-05:00",
+  "due_at_utc": "2026-12-27T14:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-1/07.jpg"
+  ],
+  "buffer_post_id": null
+}

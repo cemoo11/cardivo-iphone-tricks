@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-27",
+  "account": "main",
+  "post": 3,
+  "theme": "camera",
+  "tips": [
+    "grid-level",
+    "live-text",
+    "visual-lookup"
+  ],
+  "slides": 5,
+  "title": "3 iPhone camera tricks you need to know",
+  "caption": "iPhone features you've been sleeping on 😳\nTag a friend who needs this.\n\nA few more iPhone tips:\n• Download offline maps before a trip\n• Merge duplicate photos to free up storage\n• Use Text Replacement to type your email in two keystrokes\n• Edit or unsend an iMessage by holding it\n\nDownload Cardivo:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphonetips #techtok #iphone17 #cardivo #iphonehacks #iphonetricks #iphonefeatures",
+  "slot_et": "2026-12-27T19:00:00-05:00",
+  "due_at_utc": "2026-12-28T00:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-3/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-3/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-3/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-3/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-27/post-3/05.jpg"
+  ],
+  "buffer_post_id": null
+}

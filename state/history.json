@@ -1707,6 +1707,37 @@
         "silence-callers",
         "stolen-device"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "post": 1,
+      "theme": "accessibility",
+      "tips": [
+        "voice-isolation",
+        "live-listen",
+        "sound-recognition",
+        "eye-tracking",
+        "bold-text"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "post": 2,
+      "theme": "privacy",
+      "tips": [
+        "stolen-device",
+        "share-wifi"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "post": 3,
+      "theme": "camera",
+      "tips": [
+        "grid-level",
+        "live-text",
+        "visual-lookup"
+      ]
     }
   ]
 }
