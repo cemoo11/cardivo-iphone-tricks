@@ -1921,6 +1921,47 @@
         "volume-shutter",
         "burst"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "sound-recognition",
+        "live-listen",
+        "check-in",
+        "bold-text",
+        "namedrop",
+        "recently-deleted",
+        "shake-undo"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "eye-tracking",
+        "live-text",
+        "haptic-keyboard",
+        "pin-chats",
+        "voice-isolation",
+        "dot-com",
+        "send-later"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "calc-delete",
+        "assistive-access",
+        "grid-level",
+        "volume-shutter",
+        "mirror-front",
+        "preserve-settings"
+      ]
     }
   ]
 }

@@ -1738,6 +1738,35 @@
         "live-text",
         "visual-lookup"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": 1,
+      "theme": "safety",
+      "tips": [
+        "medical-id",
+        "find-my-offline"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": 2,
+      "theme": "privacy",
+      "tips": [
+        "silence-callers",
+        "hidden-album",
+        "precise-location",
+        "safety-check",
+        "privacy-report"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "post": 3,
+      "theme": "keyboard",
+      "tips": [
+        "calc-delete"
+      ]
     }
   ]
 }
