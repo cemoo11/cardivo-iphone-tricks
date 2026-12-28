@@ -1767,6 +1767,39 @@
       "tips": [
         "calc-delete"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "stolen-device",
+        "safety-check",
+        "precise-location",
+        "silence-callers",
+        "hide-my-email"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "walking-steadiness",
+        "motion-cues",
+        "screen-distance",
+        "medications"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": 3,
+      "theme": "camera",
+      "tips": [
+        "visual-lookup",
+        "measure",
+        "scan-docs"
+      ]
     }
   ]
 }

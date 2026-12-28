@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "account": "ny",
+  "post": 1,
+  "theme": "settings",
+  "tips": [
+    "home-search",
+    "reduce-white-point",
+    "lock-apps",
+    "dark-icons",
+    "control-center",
+    "lock-screen"
+  ],
+  "slides": 8,
+  "title": "6 iPhone settings hacks for busy New Yorkers",
+  "caption": "iPhone tricks for the 5-minute wait at the platform 🚉\nSend this to your NYC group chat.\n\nBonus iPhone hacks:\n• Convert currency right inside the Calculator\n• Show your battery percentage in the status bar\n• Scan documents straight into Notes\n• Pin your favorite chats at the top of Messages\n• Turn on a camera grid and level for straighter photos\n• Press volume up to take a photo, hold it for video\n\nWant Cardivo? Here's how 👇\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphone16 #iphonehacks #newyorkcity #iphonetips #ios #nyctiktok #cardivo #iphonetricks #nycliving",
+  "slot_et": "2026-12-29T08:30:00-05:00",
+  "due_at_utc": "2026-12-29T13:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/ny-post-1/08.jpg"
+  ],
+  "buffer_post_id": null
+}

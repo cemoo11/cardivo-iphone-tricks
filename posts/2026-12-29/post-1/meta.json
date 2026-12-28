@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "account": "main",
+  "post": 1,
+  "theme": "privacy",
+  "tips": [
+    "stolen-device",
+    "safety-check",
+    "precise-location",
+    "silence-callers",
+    "hide-my-email"
+  ],
+  "slides": 7,
+  "title": "5 privacy settings to change on your iPhone right now",
+  "caption": "Little-known iPhone tricks that save you time ⏱️\nSave this and try them today.\n\nMore hidden iPhone tricks:\n• Share your Wi-Fi password by holding iPhones close\n• Recover deleted photos from Recently Deleted\n• Scan documents straight into Notes\n• Swap contacts with NameDrop by holding two iPhones together\n• Pin your favorite chats at the top of Messages\n• Convert currency right inside the Calculator\n\nDownload Cardivo:\n1. Go to the App Store\n2. Search for \"Cardivo\"\n3. Hit Get — free download\n\n#iphonehacks #apple #cardivo #iphonetricks #iphonetipsandtricks #iphonetips #techtips",
+  "slot_et": "2026-12-29T07:00:00-05:00",
+  "due_at_utc": "2026-12-29T12:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-1/07.jpg"
+  ],
+  "buffer_post_id": null
+}

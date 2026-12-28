@@ -1962,6 +1962,48 @@
         "mirror-front",
         "preserve-settings"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": 1,
+      "theme": "settings",
+      "tips": [
+        "home-search",
+        "reduce-white-point",
+        "lock-apps",
+        "dark-icons",
+        "control-center",
+        "lock-screen"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "night-shift",
+        "low-power",
+        "battery-health",
+        "charge-limit",
+        "bg-refresh",
+        "loud-audio",
+        "auto-lock"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "screen-distance",
+        "walking-steadiness",
+        "motion-cues",
+        "sleep-schedule",
+        "live-text",
+        "scan-docs",
+        "magnifier",
+        "measure"
+      ]
     }
   ]
 }

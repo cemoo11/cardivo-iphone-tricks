@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "account": "main",
+  "post": 2,
+  "theme": "health",
+  "tips": [
+    "walking-steadiness",
+    "motion-cues",
+    "screen-distance",
+    "medications"
+  ],
+  "slides": 6,
+  "title": "4 iPhone health tricks you need to know",
+  "caption": "Save this before you forget these iPhone hacks 📌\nSave this and try them today.\n\nMore things your iPhone can do:\n• Press volume up to take a photo, hold it for video\n• Turn on a camera grid and level for straighter photos\n• Lock any app with Face ID by holding its icon\n• Move many apps at once by tapping them while dragging\n\nHow to get Cardivo 📲\n1. Open the App Store\n2. Type \"Cardivo\" in the search bar\n3. Tap Get and open the app\n\n#iphonehacks #iphonetips #iphonesettings #iphonetricks #iphone15 #iphone #cardivo",
+  "slot_et": "2026-12-29T13:00:00-05:00",
+  "due_at_utc": "2026-12-29T18:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-29/post-2/06.jpg"
+  ],
+  "buffer_post_id": null
+}
