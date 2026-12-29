@@ -2004,6 +2004,46 @@
         "magnifier",
         "measure"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "post": 1,
+      "theme": "keyboard",
+      "tips": [
+        "calc-delete",
+        "one-hand-keyboard",
+        "three-finger-undo",
+        "dot-com",
+        "trackpad",
+        "shake-undo"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "walking-steadiness",
+        "tap-top",
+        "night-shift",
+        "loud-audio",
+        "sleep-schedule",
+        "background-sounds"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "grid-level",
+        "burst",
+        "mirror-front",
+        "preserve-settings",
+        "measure",
+        "visual-lookup",
+        "text-replacement"
+      ]
     }
   ]
 }

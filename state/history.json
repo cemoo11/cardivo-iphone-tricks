@@ -1800,6 +1800,39 @@
         "measure",
         "scan-docs"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "post": 1,
+      "theme": "health",
+      "tips": [
+        "screen-distance",
+        "sleep-schedule",
+        "night-shift",
+        "walking-steadiness"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "post": 2,
+      "theme": "productivity",
+      "tips": [
+        "unit-convert",
+        "listen-page",
+        "focus-modes",
+        "universal-clipboard"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "post": 3,
+      "theme": "camera",
+      "tips": [
+        "magnifier",
+        "burst",
+        "grid-level",
+        "mirror-front"
+      ]
     }
   ]
 }
