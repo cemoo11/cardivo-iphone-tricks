@@ -1833,6 +1833,38 @@
         "grid-level",
         "mirror-front"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "post": 1,
+      "theme": "privacy",
+      "tips": [
+        "hide-my-email",
+        "share-wifi",
+        "precise-location"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "post": 2,
+      "theme": "health",
+      "tips": [
+        "loud-audio",
+        "night-shift",
+        "medications"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "post": 3,
+      "theme": "accessibility",
+      "tips": [
+        "bold-text",
+        "eye-tracking",
+        "live-listen",
+        "voice-isolation",
+        "sound-recognition"
+      ]
     }
   ]
 }

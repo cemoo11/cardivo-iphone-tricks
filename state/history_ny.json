@@ -2044,6 +2044,44 @@
         "visual-lookup",
         "text-replacement"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "battery-percent",
+        "charge-limit",
+        "battery-health",
+        "bg-refresh",
+        "low-power",
+        "auto-lock"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "shortcuts-automation",
+        "offline-maps",
+        "screen-distance",
+        "translate",
+        "sleep-schedule",
+        "motion-cues"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "unit-convert",
+        "listen-page",
+        "medications",
+        "walking-steadiness",
+        "loud-audio"
+      ]
     }
   ]
 }

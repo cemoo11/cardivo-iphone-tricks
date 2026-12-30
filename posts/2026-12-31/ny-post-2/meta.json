@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "shortcuts-automation",
+    "offline-maps",
+    "screen-distance",
+    "translate",
+    "sleep-schedule",
+    "motion-cues"
+  ],
+  "slides": 8,
+  "title": "6 iPhone tricks I learned living in New York",
+  "caption": "iPhone settings every New Yorker should change 🗽\nWhich one are you turning on first? Tell me below 👇\n\nA few more iPhone tips:\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Convert currency right inside the Calculator\n• Point your camera at text and copy it with Live Text\n• Swipe down on the Home Screen to search anything\n• Silence calls from unknown numbers\n• Swap contacts with NameDrop by holding two iPhones together\n• Edit or unsend an iMessage by holding it\n\nWant Cardivo? Here's how 👇\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#ios26 #newyorkcity #iphonehacks #ios #brooklyn #iphonetricks #cardivo #iphonetips #nyc",
+  "slot_et": "2026-12-31T12:30:00-05:00",
+  "due_at_utc": "2026-12-31T17:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2026-12-31/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}
