@@ -1865,6 +1865,40 @@
         "voice-isolation",
         "sound-recognition"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "post": 1,
+      "theme": "battery",
+      "tips": [
+        "low-power",
+        "battery-health",
+        "auto-lock",
+        "charge-limit"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "post": 2,
+      "theme": "messages",
+      "tips": [
+        "pin-chats",
+        "undo-send",
+        "recently-deleted",
+        "send-later",
+        "duplicates"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "post": 3,
+      "theme": "keyboard",
+      "tips": [
+        "one-hand-keyboard",
+        "shake-undo",
+        "double-space",
+        "three-finger-undo"
+      ]
     }
   ]
 }

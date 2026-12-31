@@ -1,0 +1,34 @@
+{
+  "date": "2027-01-01",
+  "account": "ny",
+  "post": 1,
+  "theme": "mixed",
+  "tips": [
+    "bg-refresh",
+    "background-sounds",
+    "screen-distance",
+    "live-listen",
+    "motion-cues",
+    "lock-screen",
+    "night-shift",
+    "medications"
+  ],
+  "slides": 10,
+  "title": "8 settings every New Yorker should change today",
+  "caption": "iPhone settings every New Yorker should change 🗽\nPart 160 of our daily NYC iPhone tips series.\n\nMore things your iPhone can do:\n• Edit or unsend an iMessage by holding it\n• Pin your favorite chats at the top of Messages\n• Swap contacts with NameDrop by holding two iPhones together\n• Move many apps at once by tapping them while dragging\n• Have Safari read any article out loud\n\nWant Cardivo? Here's how 👇\n1. Open App Store\n2. Search \"Cardivo app\"\n3. Tap the blue Get button\n\n#iphonetips #brooklyn #iphonetipsandtricks #nyctiktok #iphone15 #nyc #iphonetricks #cardivo #iphonehacks",
+  "slot_et": "2027-01-01T07:30:00-05:00",
+  "due_at_utc": "2027-01-01T12:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/08.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/09.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-01/ny-post-1/10.jpg"
+  ],
+  "buffer_post_id": null
+}

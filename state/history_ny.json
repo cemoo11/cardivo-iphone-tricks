@@ -2082,6 +2082,48 @@
         "walking-steadiness",
         "loud-audio"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "bg-refresh",
+        "background-sounds",
+        "screen-distance",
+        "live-listen",
+        "motion-cues",
+        "lock-screen",
+        "night-shift",
+        "medications"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "silence-callers",
+        "offline-maps",
+        "battery-percent",
+        "safety-check",
+        "magnifier"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "charge-limit",
+        "low-power",
+        "battery-health",
+        "auto-lock",
+        "live-text",
+        "measure",
+        "visual-lookup",
+        "trackpad"
+      ]
     }
   ]
 }
