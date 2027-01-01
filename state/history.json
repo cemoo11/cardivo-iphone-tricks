@@ -1899,6 +1899,41 @@
         "double-space",
         "three-finger-undo"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "post": 1,
+      "theme": "accessibility",
+      "tips": [
+        "voice-isolation",
+        "assistive-access",
+        "eye-tracking"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "post": 2,
+      "theme": "camera",
+      "tips": [
+        "preserve-settings",
+        "mirror-front",
+        "scan-docs",
+        "magnifier",
+        "live-text",
+        "burst"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "post": 3,
+      "theme": "health",
+      "tips": [
+        "walking-steadiness",
+        "sleep-schedule",
+        "medications",
+        "night-shift",
+        "motion-cues"
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "account": "main",
+  "post": 2,
+  "theme": "camera",
+  "tips": [
+    "preserve-settings",
+    "mirror-front",
+    "scan-docs",
+    "magnifier",
+    "live-text",
+    "burst"
+  ],
+  "slides": 8,
+  "title": "6 hidden iPhone camera features you're not using",
+  "caption": "Underrated iPhone features you'll use daily 💡\nSave this and try them today.\n\nMore hidden iPhone tricks:\n• Swipe down on the Home Screen to search anything\n• Back Tap: double-tap the back of your iPhone to take a screenshot\n• Use Text Replacement to type your email in two keystrokes\n• Download offline maps before a trip\n\nWant Cardivo? Here's how 👇\n1. Open the App Store\n2. Type \"Cardivo\" in the search bar\n3. Tap Get and open the app\n\n#apple #iphonetips #iphone16 #iphonetricks #iphonesettings #iphonehacks #cardivo",
+  "slot_et": "2027-01-02T15:00:00-05:00",
+  "due_at_utc": "2027-01-02T20:00:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}

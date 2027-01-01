@@ -2124,6 +2124,47 @@
         "visual-lookup",
         "trackpad"
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "post": 1,
+      "theme": "mixed",
+      "tips": [
+        "stolen-device",
+        "find-my-offline",
+        "check-in",
+        "privacy-report",
+        "crash-detection",
+        "emergency-sos"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "post": 2,
+      "theme": "mixed",
+      "tips": [
+        "undo-send",
+        "shortcuts-automation",
+        "control-center",
+        "three-finger-undo",
+        "send-later",
+        "double-space"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "post": 3,
+      "theme": "mixed",
+      "tips": [
+        "medications",
+        "eye-tracking",
+        "assistive-access",
+        "voice-isolation",
+        "magnifier",
+        "trackpad",
+        "shake-undo",
+        "one-hand-keyboard"
+      ]
     }
   ]
 }

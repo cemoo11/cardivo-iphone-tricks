@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "account": "ny",
+  "post": 2,
+  "theme": "mixed",
+  "tips": [
+    "undo-send",
+    "shortcuts-automation",
+    "control-center",
+    "three-finger-undo",
+    "send-later",
+    "double-space"
+  ],
+  "slides": 8,
+  "title": "6 iPhone tricks every New Yorker should know",
+  "caption": "iPhone tricks every New Yorker needs 🗽\nSwipe through before your stop.\n\nMore things your iPhone can do:\n• Shake your iPhone to undo typing\n• Use Text Replacement to type your email in two keystrokes\n• Move many apps at once by tapping them while dragging\n• Pin your favorite chats at the top of Messages\n• Swipe down on the Home Screen to search anything\n\nDownload Cardivo:\n1. Open the App Store on your iPhone\n2. Search \"Cardivo\"\n3. Tap Get — it's free to download\n\n#techtok #iphonehacks #newyorkcity #iphonetricks #iphonefeatures #cardivo #manhattan #iphonetips #brooklyn",
+  "slot_et": "2027-01-02T14:30:00-05:00",
+  "due_at_utc": "2027-01-02T19:30:00.000Z",
+  "images": [
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/01.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/02.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/03.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/04.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/05.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/06.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/07.jpg",
+    "https://raw.githubusercontent.com/cemoo11/cardivo-iphone-tricks/main/posts/2027-01-02/ny-post-2/08.jpg"
+  ],
+  "buffer_post_id": null
+}
